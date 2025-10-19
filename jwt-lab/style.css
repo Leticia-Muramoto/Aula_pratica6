@@ -11,7 +11,12 @@ body {
     display: flex;
     padding: 10px 0;
     text-align: center;
+
 }
+.cabecalho h1 {
+    margin: 0 auto;
+}
+
 title {
     text-align: center;
     margin: 20px 0;
