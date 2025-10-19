@@ -19,14 +19,41 @@
             <label for="senha">Senha:</label>
             <input type="senha" id="senha" name="senha" required>
 
+
             <!--Redirecionar para area.html-->
-            <button type="submit" formaction="area.html">Entrar</button>
+            <button type="submit">Entrar</button>
             
         </form>
         <div id="message"></div>
 
     </div>
+    
+    <script> // Javascript
+        const form = document.getElementById("loginForm");
+        const message = document.getElementById("message");
 
+        form.addEventListener("submit", function(event) {
+            event.preventDefault(); // impede o envio automático do formulário
+
+            const nome = document.getElementById("nome").value;
+            const senha = document.getElementById("senha").value;
+
+            if (nome === "" || senha === "") {
+            message.textContent = "Por favor, preencha todos os campos.";
+            message.style.color = "red";
+            return;
+            }
+
+            // token fixo fornecido na atividade
+            const token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."
+            
+            // salva o token no localStorage
+            localStorage.setItem("jwtToken", token);
+
+            // redireciona o usuário para a área restrita
+            window.location.href = "area.html";
+        });
+    </script>
     
 </body>
 
