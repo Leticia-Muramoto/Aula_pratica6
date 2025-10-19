@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+
+}
+.cabecalho {
+    background-color: #1e1e1e;
+    color: #fff;
+    display: flex;
+    padding: 10px 0;
+    text-align: center;
+}
+title {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.login-container {
+    margin: 50px auto;
+    width: 300px;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+}
+label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+
+
+/*Resposnsividade*/
+@media (max-width: 600px) {
+    .login-container {
+        width: 90%;
+        margin: 20px auto;
+        padding: 15px;
+    }
+} 
+    
