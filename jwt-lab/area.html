@@ -12,6 +12,47 @@
             <h1><strong>Área Restrita</strong></h1>
         </header>
 
+        <div class="login-container"> <!--Usar mesmo padrão do formulário em CSS-->
+            <form id = "loginForm"> <!--Usar mesmo padrão do formulário em CSS-->
+                <label for = "acesso">Senha de acesso: </label>
+                <input type = "text" id = "acesso" name = "acesso">
+                
+                <label for = "nome">Usuário:</label>
+                <div id = "nome"></div> <!--Exibir nome do usuário-->
+
+                <label for = "senha">Senha:</label>
+                <div id = "senha"></div> <!--Exibir senha do usuário-->
+
+                
+
+                <button type="button" id="logoutButton">Sair</button>
+
+            </form> 
+        </div>
+
+
+        <script>// Javascript
+            const EscritaNome = document.getElementById("nome");
+            const EscritaSenha = document.getElementById("senha");
+            const nome = localStorage.getItem("nome");
+            const senha = localStorage.getItem("senha");
+            
+            const Acesso = document.getElementById("acesso").value;
+
+            const token = localStorage.getItem("token");
+
+
+
+
+            EscritaNome.textContent = nome;
+            EscritaSenha.textContent = senha;
+
+            
+            
+
+
+
+        </script>
     </body>
 
     
