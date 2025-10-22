@@ -14,8 +14,8 @@
 
     <div class="login-container">
         <form id="loginForm">
-            <label for="e-mail">E-mail:</label>
-            <input type="e-mail" id="e-mail" name="e-mail">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email">
             <label for="senha">Senha:</label>
             <input type="password" id="senha" name="senha" >
 
@@ -35,7 +35,7 @@
         form.addEventListener("submit", function(event) {
             event.preventDefault(); // impede o envio automático do formulário
 
-            const nome = document.getElementById("e-mail").value;
+            const nome = document.getElementById("email").value;
             const senha = document.getElementById("senha").value;
 
             if (nome === "" || senha === "") {
