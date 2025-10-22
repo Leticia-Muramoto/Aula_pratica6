@@ -12,6 +12,59 @@
             <h1><strong>Área Restrita</strong></h1>
         </header>
 
+        <div class="login-container"> <!--Usar mesmo padrão do formulário em CSS-->
+            <form id = "loginForm"> <!--Usar mesmo padrão do formulário em CSS-->
+                
+                <label for = "nome">Usuário:</label>
+                <div id = "nome"></div> <!--Exibir nome do usuário-->
+
+                <label for = "senha">Senha:</label>
+                <div id = "senha"></div> <!--Exibir senha do usuário-->
+                
+                <h2>Token: </h1>
+                <div id = "mensagem"></div>
+
+                <button type="submit" id="logoutButton">Sair</button>
+
+            </form> 
+        </div>
+
+
+        <script>// Javascript
+            const PrintNome = document.getElementById("nome");
+            const PrintSenha = document.getElementById("senha");
+            const nome = localStorage.getItem("nome");
+            const senha = localStorage.getItem("senha");
+
+            const logout = document.getElementById("logoutButton");
+            
+
+            
+
+            
+            PrintNome.textContent = nome;
+            PrintSenha.textContent = senha;
+
+            //Token e validação
+
+            const token = localStorage.getItem("token");
+
+            mensagem.textContent = token
+                ? "Acesso permitido! Token encontrado."
+                : "Acesso negado. Faça login.";
+
+
+            //Logout
+            logout.addEventListener("click", function(event) { // Logout
+                event.preventDefault(); // impede o envio automático do formulário
+                localStorage.removeItem("token");
+                localStorage.removeItem("nome");
+                localStorage.removeItem("senha");
+                window.location.href = "index.html";
+            });
+            
+
+        </script>
     </body>
 
     

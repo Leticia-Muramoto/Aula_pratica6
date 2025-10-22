@@ -24,13 +24,13 @@
             <button type="submit">Entrar</button>
             
         </form>
-        <div id="message"></div>
+        <div id="aviso"></div>
 
     </div>
     
     <script> // Javascript
         const form = document.getElementById("loginForm");
-        const message = document.getElementById("message");
+        const aviso = document.getElementById("aviso");
 
         form.addEventListener("submit", function(event) {
             event.preventDefault(); // impede o envio automático do formulário
@@ -39,16 +39,18 @@
             const senha = document.getElementById("senha").value;
 
             if (nome === "" || senha === "") {
-            message.textContent = "Por favor, preencha todos os campos.";
-            message.style.color = "red";
+            aviso.textContent = "Por favor, preencha todos os campos.";
+            aviso.style.color = "red";
             return;
             }
 
-            // token fixo fornecido na atividade
-            const token = ""
+            // token fornecido 
+            const token = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTIzLCJuYW1lIjoiRW5nLiBDb21wdXRhXHUwMGU3XHUwMGUzbyIsInJvbGUiOiJKV1QiLCJpYXQiOjE3NTk5ODEzMTcsImV4cCI6MTc1OTk4NDkxN30.b1KfcSFInRwYnvRA0Ae5jYuL59KZmCsufPgISNGq0X0"
             
             // salva o token no localStorage
-            localStorage.setItem("jwtToken", token);
+            localStorage.setItem("token", token);
+            localStorage.setItem("nome", nome);
+            localStorage.setItem("senha", senha);
 
             // redireciona o usuário para a área restrita
             window.location.href = "area.html";
