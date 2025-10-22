@@ -10,6 +10,7 @@ Simular o fluxo completo de autenticação com JSON Web Token (JWT), desde o log
 - jwt.io
 
 ## Membros do Grupo
+Turma 102 - Prático
 - Caroline Garcia - RA:25008511
 - Letícia Mayumi Muramoto - RA:25009529
 - Matheus Balbine Simões - RA:25014592
